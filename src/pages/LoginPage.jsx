@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Navigate, useNavigate } from 'react-router-dom'
+import { Navigate, useLocation, useNavigate } from 'react-router-dom'
 import { useAuthReady, useAuthStore } from '../features/auth/model/authStore'
 
 export default function LoginPage() {
@@ -7,11 +7,13 @@ export default function LoginPage() {
   const name = useAuthStore((s) => s.name)
   const login = useAuthStore((s) => s.login)
   const navigate = useNavigate()
+  const location = useLocation()
   const [value, setValue] = useState('')
   const [err, setErr] = useState('')
+  const next = location.state && location.state.from ? location.state.from : '/movies'
 
   if (!ready) return <p className="note">Загрузка...</p>
-  if (name) return <Navigate to="/movies" replace />
+  if (name) return <Navigate to={next} replace />
 
   function onSubmit(e) {
     e.preventDefault()
@@ -21,7 +23,7 @@ export default function LoginPage() {
       return
     }
     login(clean)
-    navigate('/movies', { replace: true })
+    navigate(next, { replace: true })
   }
 
   return (
