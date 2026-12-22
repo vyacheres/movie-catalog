@@ -1,7 +1,7 @@
 import { memo } from 'react'
 import { Link } from 'react-router-dom'
 
-function MovieCard({ film, children, onRemove }) {
+function MovieCard({ film, Action, onRemove }) {
   return (
     <li className="card">
       <h2 className="card-title">
@@ -14,7 +14,7 @@ function MovieCard({ film, children, onRemove }) {
         <span> · </span>
         рейтинг {film.rating}
       </p>
-      {children}
+      {Action ? <Action id={film.id} /> : null}
       {onRemove ? (
         <button type="button" className="ghost" onClick={() => onRemove(film.id)}>
           Удалить

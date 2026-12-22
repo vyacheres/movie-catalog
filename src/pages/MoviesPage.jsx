@@ -67,7 +67,7 @@ export default function MoviesPage() {
       ) : null}
 
       {query.isSuccess && query.data.length > 0 ? (
-        <MovieList films={query.data} extra={(film) => <FavButton id={film.id} />} />
+        <MovieList films={query.data} Action={FavButton} />
       ) : null}
     </section>
   )
