@@ -1,70 +1,82 @@
-# Каталог фильмов
+<div align="center">
 
-Первая версия проекта хранится в архивном репозитории [movies-catalog](https://github.com/vyacheres/movies-catalog).
+# Movie Catalog
 
-Каталог фильмов с поиском по названию и фильтрами по жанру и году. 
+**A React movie catalog with search, favorites, and reviews.**
 
-## Технологии, которые были зайдествованы для разработки
+`React` · `Vite` · `Zustand` · `TanStack Query`
 
-- React
-- Vite
-- React Router
-- Zustand
-- TanStack Query
+[English](#english) · [Русский](#russian)
 
-## Структура проекта
+</div>
 
-```
-movie-catalog/
-├── index.html
-├── package.json
-├── vite.config.js
-├── README.md
-└── src/
-    ├── main.jsx
-    ├── app/
-    │   ├── App.jsx
-    │   ├── router.jsx
-    │   └── styles.css
-    ├── pages/
-    │   ├── HomePage.jsx
-    │   ├── MoviesPage.jsx
-    │   ├── MoviePage.jsx
-    │   ├── FavoritesPage.jsx
-    │   ├── LoginPage.jsx
-    │   └── NotFoundPage.jsx
-    ├── widgets/
-    │   ├── Header.jsx
-    │   └── Layout.jsx
-    ├── features/
-    │   ├── auth/
-    │   │   ├── model/authStore.js
-    │   │   └── ui/RequireAuth.jsx
-    │   ├── favorites/
-    │   │   ├── model/favStore.js
-    │   │   └── ui/FavButton.jsx
-    │   ├── search/
-    │   │   ├── model/useDebounce.js
-    │   │   └── ui/SearchBox.jsx
-    │   └── reviews/
-    │       └── ui/MovieReviews.jsx
-    ├── entities/
-    │   └── movie/
-    │       ├── api/films.js
-    │       └── ui/
-    │           ├── MovieCard.jsx
-    │           └── MovieList.jsx
-    └── shared/
-        └── ui/ErrorBoundary.jsx
+---
+<a id="english"></a>
+
+## English
+
+### Features
+
+- Browse movies and open their details
+- Search by title and filter by genre or year
+- Save favorites and write reviews
+- Sign in to access the app's account features
+
+### Tech stack
+
+React, Vite, React Router, Zustand, and TanStack Query.
+
+### Getting started
+
+Install Node.js, then run:
+
+```bash
+npm install
+npm run dev
 ```
 
-## Запуск
+Open the local URL printed by Vite, usually http://localhost:5173.
 
-Для запуска потребуется Node.js.
-
-```
-npm install (для подкачки зависимостей)
-npm run dev (для запуска проекта)
+```bash
+npm run build
+npm run lint
 ```
 
-После старта запускается локальный сервер и в терминале будет адрес, обычно http://localhost:5173 копируйте его и вставляйте в браузере.
+The [first version](https://github.com/vyacheres/movies-catalog) is archived.
+
+---
+
+---
+
+<a id="russian"></a>
+
+## Русский
+
+### Возможности
+
+- Просмотр каталога и карточек фильмов
+- Поиск по названию и фильтрация по жанру и году
+- Добавление фильмов в избранное и публикация отзывов
+- Вход для доступа к функциям аккаунта
+
+### Технологии
+
+React, Vite, React Router, Zustand и TanStack Query.
+
+### Запуск
+
+Установите Node.js и выполните:
+
+```bash
+npm install
+npm run dev
+```
+
+Откройте адрес, который выведет Vite, обычно http://localhost:5173.
+
+```bash
+npm run build
+npm run lint
+```
+
+[Первая версия проекта](https://github.com/vyacheres/movies-catalog) находится в архиве.
