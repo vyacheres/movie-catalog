@@ -1,4 +1,4 @@
-> **Старая версия.** Полная история первой версии находится в архивном репозитории [movies-catalog](https://github.com/vyacheres/movies-catalog).
+> **Старая версия.** Полная история первой версии находится в репозитории [movies-catalog](https://github.com/vyacheres/movies-catalog).
 
 # Каталог фильмов
 
